@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anastasiiamartemianova1-source.github.io/china/sitemap.xml
